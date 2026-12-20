@@ -209,6 +209,16 @@
       "kernel_range": "6.1 ~ 6.12.94 (CONFIG_IPV6)",
       "build": "cxx",
       "upstream": "https://github.com/qwerty-po/security-research"
+    },
+    {
+      "id": "21dirtywrap",
+      "cve": "CVE-2026-145930",
+      "name": "Dirty Wrap (kTLS sk_msg page-cache write)",
+      "type": "kernel page-cache write",
+      "published": "2026-12",
+      "kernel_range": "4.20 ~ 7.4-rc6 (RHEL 8.10 等回移植内核也可能受影响)",
+      "build": "python",
+      "upstream": "https://github.com/AgusNicco/DirtyWrap"
     }
   ]
 }
