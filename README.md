@@ -27,7 +27,7 @@ git grep -n -F 'CVE-2026-31431' -- manifest.json
 ./08copyfail/bin/exploit
 ```
 
-纯 Python / Shell 条目（`06chwoot`、`19lpe-quartet`）没有 `bin/`，直接运行条目目录里的脚本。
+纯 Python / Shell 条目（`06chwoot`、`19lpe-quartet`、`21dirtywrap`）没有 `bin/`，直接运行条目目录里的脚本。
 
 ## 只下载 tools
 
